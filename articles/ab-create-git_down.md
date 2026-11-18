@@ -46,10 +46,10 @@ get_commits_tags(repo, ref = "main")
 #> # A tibble: 4 × 9
 #>   sha            summary message author email when                order tag.name
 #>   <chr>          <chr>   <chr>   <chr>  <chr> <dttm>              <int> <chr>   
-#> 1 5330afb507c21… Add NE… "Add N… Alice  alic… 2026-11-11 04:44:45     4 NA      
-#> 2 a334ca9b1bdd9… Third … "Third… Alice  alic… 2026-11-11 04:44:45     3 v0.1    
-#> 3 5d3e4acd56148… exampl… "examp… Alice  alic… 2026-11-11 04:44:45     2 v0.1    
-#> 4 56890fde11737… First … "First… Alice  alic… 2026-11-11 04:44:45     1 v0.1    
+#> 1 6b524567f656c… Add NE… "Add N… Alice  alic… 2026-11-18 05:56:03     4 NA      
+#> 2 2086ad1b4971f… Third … "Third… Alice  alic… 2026-11-18 05:56:03     3 v0.1    
+#> 3 d991a43576bd9… exampl… "examp… Alice  alic… 2026-11-18 05:56:03     2 v0.1    
+#> 4 56bb6cd870ab1… First … "First… Alice  alic… 2026-11-18 05:56:03     1 v0.1    
 #> # ℹ 1 more variable: tag.message <chr>
 ```
 
@@ -63,13 +63,13 @@ get_commits_pattern(repo, pattern = "#[[:digit:]]+", ref = "main")
 #> # A tibble: 7 × 12
 #>   sha            summary message author email when                order tag.name
 #>   <chr>          <chr>   <chr>   <chr>  <chr> <dttm>              <int> <chr>   
-#> 1 5330afb507c21… Add NE… "Add N… Alice  alic… 2026-11-11 04:44:45     4 NA      
-#> 2 5330afb507c21… Add NE… "Add N… Alice  alic… 2026-11-11 04:44:45     4 NA      
-#> 3 5330afb507c21… Add NE… "Add N… Alice  alic… 2026-11-11 04:44:45     4 NA      
-#> 4 a334ca9b1bdd9… Third … "Third… Alice  alic… 2026-11-11 04:44:45     3 v0.1    
-#> 5 a334ca9b1bdd9… Third … "Third… Alice  alic… 2026-11-11 04:44:45     3 v0.1    
-#> 6 5d3e4acd56148… exampl… "examp… Alice  alic… 2026-11-11 04:44:45     2 v0.1    
-#> 7 56890fde11737… First … "First… Alice  alic… 2026-11-11 04:44:45     1 v0.1    
+#> 1 6b524567f656c… Add NE… "Add N… Alice  alic… 2026-11-18 05:56:03     4 NA      
+#> 2 6b524567f656c… Add NE… "Add N… Alice  alic… 2026-11-18 05:56:03     4 NA      
+#> 3 6b524567f656c… Add NE… "Add N… Alice  alic… 2026-11-18 05:56:03     4 NA      
+#> 4 2086ad1b4971f… Third … "Third… Alice  alic… 2026-11-18 05:56:03     3 v0.1    
+#> 5 2086ad1b4971f… Third … "Third… Alice  alic… 2026-11-18 05:56:03     3 v0.1    
+#> 6 d991a43576bd9… exampl… "examp… Alice  alic… 2026-11-18 05:56:03     2 v0.1    
+#> 7 56bb6cd870ab1… First … "First… Alice  alic… 2026-11-18 05:56:03     1 v0.1    
 #> # ℹ 4 more variables: tag.message <chr>, pattern.type <chr>,
 #> #   pattern.content <chr>, pattern.title <chr>
 ```
@@ -89,6 +89,6 @@ With this example, the vignette will show this content:
 
 | File        | Tracked in git | Date of creation    | Last modification   |
 |:------------|:---------------|:--------------------|:--------------------|
-| NEWS.md     | Yes            | 2026-11-11 04:44:45 | 2026-11-11 04:44:45 |
-| example.txt | Yes            | 2026-11-11 04:44:45 | 2026-11-11 04:44:45 |
-| R/my_mean.R | No             | NA                  | 2026-11-11 04:44:45 |
+| NEWS.md     | Yes            | 2026-11-18 05:56:03 | 2026-11-18 05:56:03 |
+| example.txt | Yes            | 2026-11-18 05:56:03 | 2026-11-18 05:56:03 |
+| R/my_mean.R | No             | NA                  | 2026-11-18 05:56:03 |

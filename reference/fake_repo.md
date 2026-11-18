@@ -30,8 +30,8 @@ Fake repository contains a few files with an initiated git repository.
 ``` r
 # Fake repository with git
 fake_repo()
-#> [1] "/tmp/RtmpMFJfOv/git2r-18413d82e1ae"
+#> [1] "/tmp/RtmpXuChP2/git2r-190e510b0f9b"
 # Fake repository that looks like package with git
 fake_repo(as.package = TRUE)
-#> [1] "/tmp/RtmpMFJfOv/git2r-18416a0c66f0"
+#> [1] "/tmp/RtmpXuChP2/git2r-190e4ebe85ee"
 ```
