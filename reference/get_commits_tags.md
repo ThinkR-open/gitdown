@@ -61,9 +61,9 @@ get_commits_tags(repo = repo)
 #> # A tibble: 4 × 9
 #>   sha            summary message author email when                order tag.name
 #>   <chr>          <chr>   <chr>   <chr>  <chr> <dttm>              <int> <chr>   
-#> 1 4cc4899d4e966… Add NE… "Add N… Alice  alic… 2026-11-18 05:55:59     4 NA      
-#> 2 be4f1c51c6752… Third … "Third… Alice  alic… 2026-11-18 05:55:59     3 v0.1    
-#> 3 e2da87b6c13d2… exampl… "examp… Alice  alic… 2026-11-18 05:55:59     2 v0.1    
-#> 4 64964a371159f… First … "First… Alice  alic… 2026-11-18 05:55:59     1 v0.1    
+#> 1 e3b60c45533b0… Add NE… "Add N… Alice  alic… 2026-11-25 07:01:15     4 NA      
+#> 2 ac75f0b52d241… Third … "Third… Alice  alic… 2026-11-25 07:01:15     3 v0.1    
+#> 3 43aff9f8abaef… exampl… "examp… Alice  alic… 2026-11-25 07:01:15     2 v0.1    
+#> 4 7d935e2922b31… First … "First… Alice  alic… 2026-11-25 07:01:15     1 v0.1    
 #> # ℹ 1 more variable: tag.message <chr>
 ```
