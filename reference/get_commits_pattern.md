@@ -84,13 +84,13 @@ get_commits_pattern(repo = repo, pattern = c("Ticket" = "#[[:digit:]]+"))
 #> # A tibble: 7 × 12
 #>   sha            summary message author email when                order tag.name
 #>   <chr>          <chr>   <chr>   <chr>  <chr> <dttm>              <int> <chr>   
-#> 1 e3b60c45533b0… Add NE… "Add N… Alice  alic… 2026-11-25 07:01:15     4 NA      
-#> 2 e3b60c45533b0… Add NE… "Add N… Alice  alic… 2026-11-25 07:01:15     4 NA      
-#> 3 e3b60c45533b0… Add NE… "Add N… Alice  alic… 2026-11-25 07:01:15     4 NA      
-#> 4 ac75f0b52d241… Third … "Third… Alice  alic… 2026-11-25 07:01:15     3 v0.1    
-#> 5 ac75f0b52d241… Third … "Third… Alice  alic… 2026-11-25 07:01:15     3 v0.1    
-#> 6 43aff9f8abaef… exampl… "examp… Alice  alic… 2026-11-25 07:01:15     2 v0.1    
-#> 7 7d935e2922b31… First … "First… Alice  alic… 2026-11-25 07:01:15     1 v0.1    
+#> 1 9e8a57a38a515… Add NE… "Add N… Alice  alic… 2026-12-02 20:07:22     4 NA      
+#> 2 9e8a57a38a515… Add NE… "Add N… Alice  alic… 2026-12-02 20:07:22     4 NA      
+#> 3 9e8a57a38a515… Add NE… "Add N… Alice  alic… 2026-12-02 20:07:22     4 NA      
+#> 4 9f66678a45872… Third … "Third… Alice  alic… 2026-12-02 20:07:22     3 v0.1    
+#> 5 9f66678a45872… Third … "Third… Alice  alic… 2026-12-02 20:07:22     3 v0.1    
+#> 6 2f868bf0d4362… exampl… "examp… Alice  alic… 2026-12-02 20:07:22     2 v0.1    
+#> 7 1df0ebfd9a5d6… First … "First… Alice  alic… 2026-12-02 20:07:22     1 v0.1    
 #> # ℹ 4 more variables: tag.message <chr>, pattern.type <chr>,
 #> #   pattern.content <chr>, pattern.title <chr>
 get_commits_pattern(repo = repo,
@@ -99,18 +99,18 @@ get_commits_pattern(repo = repo,
 #> # A tibble: 12 × 12
 #>    sha           summary message author email when                order tag.name
 #>    <chr>         <chr>   <chr>   <chr>  <chr> <dttm>              <int> <chr>   
-#>  1 e3b60c45533b… Add NE… "Add N… Alice  alic… 2026-11-25 07:01:15     4 NA      
-#>  2 e3b60c45533b… Add NE… "Add N… Alice  alic… 2026-11-25 07:01:15     4 NA      
-#>  3 e3b60c45533b… Add NE… "Add N… Alice  alic… 2026-11-25 07:01:15     4 NA      
-#>  4 e3b60c45533b… Add NE… "Add N… Alice  alic… 2026-11-25 07:01:15     4 NA      
-#>  5 e3b60c45533b… Add NE… "Add N… Alice  alic… 2026-11-25 07:01:15     4 NA      
-#>  6 ac75f0b52d24… Third … "Third… Alice  alic… 2026-11-25 07:01:15     3 v0.1    
-#>  7 ac75f0b52d24… Third … "Third… Alice  alic… 2026-11-25 07:01:15     3 v0.1    
-#>  8 ac75f0b52d24… Third … "Third… Alice  alic… 2026-11-25 07:01:15     3 v0.1    
-#>  9 43aff9f8abae… exampl… "examp… Alice  alic… 2026-11-25 07:01:15     2 v0.1    
-#> 10 43aff9f8abae… exampl… "examp… Alice  alic… 2026-11-25 07:01:15     2 v0.1    
-#> 11 7d935e2922b3… First … "First… Alice  alic… 2026-11-25 07:01:15     1 v0.1    
-#> 12 7d935e2922b3… First … "First… Alice  alic… 2026-11-25 07:01:15     1 v0.1    
+#>  1 9e8a57a38a51… Add NE… "Add N… Alice  alic… 2026-12-02 20:07:22     4 NA      
+#>  2 9e8a57a38a51… Add NE… "Add N… Alice  alic… 2026-12-02 20:07:22     4 NA      
+#>  3 9e8a57a38a51… Add NE… "Add N… Alice  alic… 2026-12-02 20:07:22     4 NA      
+#>  4 9e8a57a38a51… Add NE… "Add N… Alice  alic… 2026-12-02 20:07:22     4 NA      
+#>  5 9e8a57a38a51… Add NE… "Add N… Alice  alic… 2026-12-02 20:07:22     4 NA      
+#>  6 9f66678a4587… Third … "Third… Alice  alic… 2026-12-02 20:07:22     3 v0.1    
+#>  7 9f66678a4587… Third … "Third… Alice  alic… 2026-12-02 20:07:22     3 v0.1    
+#>  8 9f66678a4587… Third … "Third… Alice  alic… 2026-12-02 20:07:22     3 v0.1    
+#>  9 2f868bf0d436… exampl… "examp… Alice  alic… 2026-12-02 20:07:22     2 v0.1    
+#> 10 2f868bf0d436… exampl… "examp… Alice  alic… 2026-12-02 20:07:22     2 v0.1    
+#> 11 1df0ebfd9a5d… First … "First… Alice  alic… 2026-12-02 20:07:22     1 v0.1    
+#> 12 1df0ebfd9a5d… First … "First… Alice  alic… 2026-12-02 20:07:22     1 v0.1    
 #> # ℹ 4 more variables: tag.message <chr>, pattern.type <chr>,
 #> #   pattern.content <chr>, pattern.title <chr>
 ```
