@@ -47,10 +47,10 @@ get_info(list.files(repo)[1], repo = repo)
 #> 
 #> $first_modif
 #>                     first 
-#> "2026-12-02 20:07:22 UTC" 
+#> "2026-12-09 09:41:30 UTC" 
 #> 
 #> $last_modif
 #>                      last 
-#> "2026-12-02 20:07:22 UTC" 
+#> "2026-12-09 09:41:30 UTC" 
 #> 
 ```
